@@ -1,0 +1,16 @@
+requests
+pydoll-python
+httpx
+tls_client
+python-dateutil
+colorama
+pystyle
+websocket-client
+notify-py
+asyncio-atexit
+curl_cffi
+pillow
+python-socks
+websockets
+primp
+rich

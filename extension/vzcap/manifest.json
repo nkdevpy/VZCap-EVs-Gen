@@ -1,0 +1,72 @@
+{
+  "manifest_version": 3,
+  "name": "VZCap",
+  "version": "1.0.0",
+  "description": "VZCap browser solver extension for PopularCaptcha, reCAPTCHA v2, and reCAPTCHA v3.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "VZCap",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/notify.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": ["https://*.hcaptcha.com/*"],
+      "js": ["src/hook.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://*.hcaptcha.com/*"],
+      "js": ["src/motion.js", "src/frame.js", "src/relay.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": ["<all_urls>"],
+      "exclude_matches": ["https://*.hcaptcha.com/*"],
+      "js": ["src/motion.js", "src/universal.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["icons/icon32.png"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "permissions": [
+    "storage",
+    "activeTab",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8080/*",
+    "http://localhost:8080/*",
+    "https://vzcap.xyz/*",
+    "https://*.vzcap.xyz/*",
+    "https://*.hcaptcha.com/*",
+    "<all_urls>"
+  ]
+}

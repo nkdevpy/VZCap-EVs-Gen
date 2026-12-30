@@ -1,0 +1,41 @@
+{
+    "bulkmail": {
+        "api_key": "",
+        "product_id": 891
+    },
+    "emailprovider": {
+        "name": "bulkmail",
+        "clientkey": "",
+        "product_id": 891
+    },
+    "mailtype": "new",
+    "proxymode": "rotate",
+    "browser": "chrome",
+    "purchasemail": true,
+    "threads": 1,
+    "adbrotation": false,
+    "vpn": false,
+    "useproxy": false,
+    "mullvad": {
+        "enabled": false,
+        "usevpn": false,
+        "useproxy": false,
+        "account": "",
+        "disabledcountries": [
+            "nz",
+            "az"
+        ],
+        "use_proxy": false,
+        "use_vpn": false
+    },
+    "amount": 1,
+    "headless": false,
+    "webhookurl": "",
+    "webhookenabled": false,
+    "captchaenabled": true,
+    "use_proxy": false,
+    "proxy_mode": "rotate",
+    "captcha_enabled": true,
+    "webhook_url": "",
+    "webhook_enabled": false
+}
