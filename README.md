@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="VZCap" src="https://vzcap.xyz/assets/images/vzcap-logo.png" width="88">
+  <img alt="VZCap" src="https://cdn.discordapp.com/emojis/1586483781131571292.png" width="88">
 </p>
 
 <h1 align="center">VZCap Gen</h1>
